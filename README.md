@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hands-projects.png" alt="Banner" width="100%" />
+  <img src="https://github.com/user-attachments/assets/9e04f25d-cfdc-4337-a6e7-52ea2a818abd" alt="Banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Eleonora</h1>
@@ -36,7 +36,7 @@
 
 </td>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/cat.png" alt="Me debugging" width="100%" />
+      <img src="https://github.com/user-attachments/assets/86c42cba-ae79-4e4e-ad78-53ccc9a90dc5" alt="Me debugging" width="100%" />
       <br/>
       <sub><i>me debugging at 3am</i></sub>
     </td>
@@ -119,15 +119,12 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=react-dark&hide_border=true&bg_color=0d1117&area=true" alt="Activity Graph" width="100%" />
-</p><img width="828" height="267" alt="pixel-pc" src="https://github.com/user-attachments/assets/3bda7339-ae08-49e5-8f09-5918a1be3346" />
-<img width="564" height="564" alt="cat" src="https://github.com/user-attachments/assets/86c42cba-ae79-4e4e-ad78-53ccc9a90dc5" />
-<img width="1200" height="549" alt="hands-projects" src="https://github.com/user-attachments/assets/9e04f25d-cfdc-4337-a6e7-52ea2a818abd" />
-
+</p>
 
 ---
 
 <p align="center">
-  <img src="assets/pixel-pc.png" alt="Pixel computer" width="100%" />
+  <img src="https://github.com/user-attachments/assets/3bda7339-ae08-49e5-8f09-5918a1be3346" alt="Pixel computer" width="100%" />
 </p>
 
 <p align="center">📌 Check my pinned repositories for projects and experiments.</p>
