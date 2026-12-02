@@ -119,7 +119,10 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=react-dark&hide_border=true&bg_color=0d1117&area=true" alt="Activity Graph" width="100%" />
-</p>
+</p><img width="828" height="267" alt="pixel-pc" src="https://github.com/user-attachments/assets/3bda7339-ae08-49e5-8f09-5918a1be3346" />
+<img width="564" height="564" alt="cat" src="https://github.com/user-attachments/assets/86c42cba-ae79-4e4e-ad78-53ccc9a90dc5" />
+<img width="1200" height="549" alt="hands-projects" src="https://github.com/user-attachments/assets/9e04f25d-cfdc-4337-a6e7-52ea2a818abd" />
+
 
 ---
 
